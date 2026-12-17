@@ -1,4 +1,4 @@
-# NexaMart | Análisis comercial con SQL y Power BI
+# NexaMart – Análisis comercial
 
 **SQL · MySQL · Power BI · DAX**
 
